@@ -1,0 +1,505 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe.tests\\clienttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|solutionrelative:progpoe.tests\\clienttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\migrations\\20260418160618_fixcontractmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\migrations\\20260418160618_fixcontractmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\migrations\\20260416141008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\migrations\\20260416141008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe.tests\\contracttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|solutionrelative:progpoe.tests\\contracttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe.tests\\progpoe.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|solutionrelative:progpoe.tests\\progpoe.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\progpoe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\progpoe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe.tests\\servicerequesttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC5F9FB-3139-4CFC-9B2D-2E1D16FA1C5F}|PROGPOE.Tests\\PROGPOE.Tests.csproj|solutionrelative:progpoe.tests\\servicerequesttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\services\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\services\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|c:\\users\\lab_services_student\\source\\repos\\progpoe\\progpoe\\progpoe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AA77A8AF-4F79-18DD-5E9B-DE5E8F867568}|PROGPOE\\PROGPOE.csproj|solutionrelative:progpoe\\progpoe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0BAAAAAAAAAAArwEIBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T10:52:56.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PROGPOE\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:52:37.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientTest.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ClientTest.cs",
+              "RelativeDocumentMoniker": "PROGPOE.Tests\\ClientTest.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ClientTest.cs",
+              "RelativeToolTip": "PROGPOE.Tests\\ClientTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:34:29.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PROGPOE\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PROGPOE\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T18:58:32.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Models\\Contract.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\Contract.cs",
+              "RelativeToolTip": "PROGPOE\\Models\\Contract.cs",
+              "ViewState": "AgIAAAsAAACgmZmZmVkuwB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:20:07.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260416141008_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Migrations\\20260416141008_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Migrations\\20260416141008_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Migrations\\20260416141008_InitialCreate.cs",
+              "RelativeToolTip": "PROGPOE\\Migrations\\20260416141008_InitialCreate.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:10:09.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260418160618_FixContractModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Migrations\\20260418160618_FixContractModel.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Migrations\\20260418160618_FixContractModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Migrations\\20260418160618_FixContractModel.cs",
+              "RelativeToolTip": "PROGPOE\\Migrations\\20260418160618_FixContractModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:06:19.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "PROGPOE\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:30:24.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAE4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T21:36:23.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ServiceRequestController.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Controllers\\ServiceRequestController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ServiceRequestController.cs",
+              "RelativeToolTip": "PROGPOE\\Controllers\\ServiceRequestController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:23:14.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServiceRequestTest.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ServiceRequestTest.cs",
+              "RelativeDocumentMoniker": "PROGPOE.Tests\\ServiceRequestTest.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ServiceRequestTest.cs",
+              "RelativeToolTip": "PROGPOE.Tests\\ServiceRequestTest.cs",
+              "ViewState": "AgIAABYAAACAMjMzMzMIwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:58:55.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContractController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ContractController.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Controllers\\ContractController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Controllers\\ContractController.cs",
+              "RelativeToolTip": "PROGPOE\\Controllers\\ContractController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:22:38.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PROGPOE.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\PROGPOE.csproj",
+              "RelativeDocumentMoniker": "PROGPOE\\PROGPOE.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\PROGPOE.csproj",
+              "RelativeToolTip": "PROGPOE\\PROGPOE.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T13:20:51.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Program.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Program.cs",
+              "RelativeToolTip": "PROGPOE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:37:21.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "PROGPOE\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAwAQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-18T21:29:32.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PROGPOE.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\PROGPOE.Tests.csproj",
+              "RelativeDocumentMoniker": "PROGPOE.Tests\\PROGPOE.Tests.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\PROGPOE.Tests.csproj",
+              "RelativeToolTip": "PROGPOE.Tests\\PROGPOE.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-18T16:29:54.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContractTest.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ContractTest.cs",
+              "RelativeDocumentMoniker": "PROGPOE.Tests\\ContractTest.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE.Tests\\ContractTest.cs",
+              "RelativeToolTip": "PROGPOE.Tests\\ContractTest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAvwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:58:35.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\Client.cs",
+              "RelativeToolTip": "PROGPOE\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:19:53.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Services\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Services\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Services\\AppDbContext.cs",
+              "RelativeToolTip": "PROGPOE\\Services\\AppDbContext.cs",
+              "ViewState": "AgIAABoAAAAgzczMzIwtwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:21:38.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ServiceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\ServiceRequest.cs",
+              "RelativeDocumentMoniker": "PROGPOE\\Models\\ServiceRequest.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Models\\ServiceRequest.cs",
+              "RelativeToolTip": "PROGPOE\\Models\\ServiceRequest.cs",
+              "ViewState": "AgIAAAMAAACgzMzMzMwpwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:20:35.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\ServiceRequests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\ServiceRequests\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:36:02.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\ServiceRequests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\ServiceRequests\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:36:48.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Contracts\\Create.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Contracts\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Contracts\\Create.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Contracts\\Create.cshtml",
+              "ViewState": "AgIAABYAAADAMjMzMzMbwCIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:35:08.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Contracts\\Index.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Contracts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Contracts\\Index.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Contracts\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:35:31.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Clients\\Index.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Clients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Clients\\Index.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Clients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:32:42.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\appsettings.json",
+              "RelativeDocumentMoniker": "PROGPOE\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\appsettings.json",
+              "RelativeToolTip": "PROGPOE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T13:40:38.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Clients\\Create.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\Clients\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\Clients\\Create.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\Clients\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T13:34:20.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T19:09:42.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PROGPOE",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\PROGPOE.csproj",
+              "RelativeDocumentMoniker": "PROGPOE\\PROGPOE.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\PROGPOE.csproj",
+              "RelativeToolTip": "PROGPOE\\PROGPOE.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T18:58:02.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PROGPOE\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\PROGPOE\\PROGPOE\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PROGPOE\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T19:12:25.176Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

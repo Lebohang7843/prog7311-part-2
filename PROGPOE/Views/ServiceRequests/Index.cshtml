@@ -1,0 +1,27 @@
+﻿@model IEnumerable<PROGPOE.Models.ServiceRequest>
+
+<h2>Service Requests</h2>
+
+<a asp-action="Create" class="btn btn-primary">Create New</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Description</th>
+            <th>USD</th>
+            <th>ZAR</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Description</td>
+                <td>@item.CostUSD</td>
+                <td>@item.CostZAR</td>
+                <td>@item.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

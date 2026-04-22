@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PROGPOE.Tests/PROGPOE.Tests.csproj" Id="0ac5f9fb-3139-4cfc-9b2d-2e1d16fa1c5f" />
+  <Project Path="PROGPOE/PROGPOE.csproj" />
+</Solution>

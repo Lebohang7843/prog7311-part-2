@@ -1,0 +1,472 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<style>
+    /* ── Hero ────────────────────────────────────────────── */
+    .hero {
+        position: relative;
+        padding: 100px 0 80px;
+        overflow: hidden;
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background:
+            radial-gradient(ellipse 60% 50% at 70% 40%, rgba(99,179,237,.08) 0%, transparent 70%),
+            radial-gradient(ellipse 40% 60% at 20% 80%, rgba(99,179,237,.05) 0%, transparent 60%);
+        pointer-events: none;
+    }
+
+    .hero-grid-bg {
+        position: absolute;
+        inset: 0;
+        background-image:
+            linear-gradient(rgba(99,179,237,.06) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(99,179,237,.06) 1px, transparent 1px);
+        background-size: 48px 48px;
+        mask-image: radial-gradient(ellipse 80% 80% at 50% 0%, black 40%, transparent 100%);
+        pointer-events: none;
+    }
+
+    .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: .7rem;
+        font-weight: 600;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+        color: #63b3ed;
+        margin-bottom: 24px;
+    }
+
+    .hero-eyebrow-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #63b3ed;
+        animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @@keyframes pulse-dot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50%       { opacity: .4; transform: scale(.7); }
+    }
+
+    .hero-headline {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: clamp(2.6rem, 5vw, 4rem);
+        font-weight: 400;
+        line-height: 1.12;
+        color: #f0f4f8;
+        letter-spacing: -.02em;
+        margin-bottom: 24px;
+    }
+
+    .hero-headline em {
+        font-style: italic;
+        color: #63b3ed;
+    }
+
+    .hero-sub {
+        font-size: 1.05rem;
+        color: #8a99aa;
+        line-height: 1.7;
+        max-width: 480px;
+        margin-bottom: 40px;
+    }
+
+    .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .btn-primary-custom {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 28px;
+        background: #63b3ed;
+        color: #0d1117;
+        font-size: .85rem;
+        font-weight: 700;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        border: none;
+        border-radius: 4px;
+        text-decoration: none;
+        transition: background .2s, transform .15s;
+    }
+
+    .btn-primary-custom:hover {
+        background: #90cdf4;
+        color: #0d1117;
+        transform: translateY(-1px);
+        text-decoration: none;
+    }
+
+    .btn-ghost-custom {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 28px;
+        background: transparent;
+        color: #8a99aa;
+        font-size: .85rem;
+        font-weight: 600;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        border: 1px solid rgba(138,153,170,.3);
+        border-radius: 4px;
+        text-decoration: none;
+        transition: border-color .2s, color .2s, transform .15s;
+    }
+
+    .btn-ghost-custom:hover {
+        border-color: #63b3ed;
+        color: #63b3ed;
+        transform: translateY(-1px);
+        text-decoration: none;
+    }
+
+    /* ── Stats strip ─────────────────────────────────────── */
+    .stats-strip {
+        border-top: 1px solid rgba(99,179,237,.12);
+        border-bottom: 1px solid rgba(99,179,237,.12);
+        padding: 36px 0;
+        margin: 0 0 72px;
+    }
+
+    .stat-item {
+        text-align: center;
+        position: relative;
+    }
+
+    .stat-item + .stat-item::before {
+        content: '';
+        position: absolute;
+        left: 0; top: 10%; height: 80%;
+        width: 1px;
+        background: rgba(99,179,237,.15);
+    }
+
+    .stat-number {
+        font-family: 'Georgia', serif;
+        font-size: 2.2rem;
+        font-weight: 400;
+        color: #63b3ed;
+        line-height: 1;
+        margin-bottom: 6px;
+    }
+
+    .stat-label {
+        font-size: .72rem;
+        font-weight: 600;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        color: #5a6a7a;
+    }
+
+    /* ── Feature cards ───────────────────────────────────── */
+    .section-label {
+        font-size: .7rem;
+        font-weight: 600;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+        color: #63b3ed;
+        margin-bottom: 12px;
+    }
+
+    .section-title {
+        font-family: 'Georgia', serif;
+        font-size: 1.9rem;
+        font-weight: 400;
+        color: #e2e8f0;
+        letter-spacing: -.01em;
+        margin-bottom: 48px;
+    }
+
+    .feature-card {
+        background: rgba(255,255,255,.03);
+        border: 1px solid rgba(99,179,237,.1);
+        border-radius: 8px;
+        padding: 32px 28px;
+        height: 100%;
+        transition: border-color .25s, background .25s, transform .2s;
+        text-decoration: none;
+        display: block;
+        color: inherit;
+    }
+
+    .feature-card:hover {
+        border-color: rgba(99,179,237,.4);
+        background: rgba(99,179,237,.05);
+        transform: translateY(-3px);
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .feature-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 6px;
+        background: rgba(99,179,237,.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+    }
+
+    .feature-card-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: #e2e8f0;
+        margin-bottom: 10px;
+    }
+
+    .feature-card-text {
+        font-size: .875rem;
+        color: #6b7a8d;
+        line-height: 1.65;
+        margin-bottom: 20px;
+    }
+
+    .feature-card-link {
+        font-size: .75rem;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: #63b3ed;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .feature-card-link .arrow {
+        transition: transform .2s;
+    }
+
+    .feature-card:hover .arrow {
+        transform: translateX(4px);
+    }
+
+    /* ── Quick access ────────────────────────────────────── */
+    .quick-access {
+        margin-top: 72px;
+        padding: 48px;
+        background: rgba(255,255,255,.02);
+        border: 1px solid rgba(99,179,237,.1);
+        border-radius: 10px;
+        margin-bottom: 80px;
+    }
+
+    .quick-access-title {
+        font-size: .7rem;
+        font-weight: 600;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+        color: #5a6a7a;
+        margin-bottom: 20px;
+    }
+
+    .quick-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(99,179,237,.07);
+        color: #8a99aa;
+        text-decoration: none;
+        font-size: .9rem;
+        transition: color .2s;
+    }
+
+    .quick-link:last-child { border-bottom: none; }
+
+    .quick-link:hover {
+        color: #63b3ed;
+        text-decoration: none;
+    }
+
+    .quick-link-label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .quick-link-dot {
+        width: 5px; height: 5px;
+        border-radius: 50%;
+        background: currentColor;
+        flex-shrink: 0;
+    }
+
+    .quick-link-arrow { font-size: .8rem; }
+
+    /* ── Fade-in on load ─────────────────────────────────── */
+    .fade-up {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUp .6s ease forwards;
+    }
+
+    .fade-up:nth-child(1) { animation-delay: .05s; }
+    .fade-up:nth-child(2) { animation-delay: .15s; }
+    .fade-up:nth-child(3) { animation-delay: .25s; }
+    .fade-up:nth-child(4) { animation-delay: .35s; }
+
+    @@keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+
+<!-- ── Hero ───────────────────────────────────────────────── -->
+<section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="container-fluid px-4">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <div class="fade-up">
+                    <p class="hero-eyebrow">
+                        <span class="hero-eyebrow-dot"></span>
+                        Management Platform
+                    </p>
+                </div>
+                <div class="fade-up">
+                    <h1 class="hero-headline">
+                        Manage clients,<br>
+                        contracts &amp;<br>
+                        <em>service requests</em>
+                    </h1>
+                </div>
+                <div class="fade-up">
+                    <p class="hero-sub">
+                        PROGPOE brings your client relationships, contract lifecycle,
+                        and service workflows into one streamlined workspace.
+                    </p>
+                </div>
+                <div class="fade-up hero-actions">
+                    <a asp-controller="Clients" asp-action="Index" class="btn-primary-custom">
+                        View Clients
+                        <span>→</span>
+                    </a>
+                    <a asp-controller="ServiceRequests" asp-action="Index" class="btn-ghost-custom">
+                        Service Requests
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── Stats ──────────────────────────────────────────────── -->
+<div class="stats-strip">
+    <div class="container-fluid px-4">
+        <div class="row">
+            <div class="col-4 stat-item">
+                <div class="stat-number">Clients</div>
+                <div class="stat-label">Manage &amp; track</div>
+            </div>
+            <div class="col-4 stat-item">
+                <div class="stat-number">Contracts</div>
+                <div class="stat-label">Full lifecycle</div>
+            </div>
+            <div class="col-4 stat-item">
+                <div class="stat-number">Requests</div>
+                <div class="stat-label">Service pipeline</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ── Feature cards ──────────────────────────────────────── -->
+<div class="container-fluid px-4">
+    <p class="section-label">What you can do</p>
+    <h2 class="section-title">Everything in one place</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <a asp-controller="Clients" asp-action="Index" class="feature-card">
+                <div class="feature-icon">👤</div>
+                <h3 class="feature-card-title">Client Management</h3>
+                <p class="feature-card-text">
+                    Keep a complete record of every client — contact details,
+                    history, and linked contracts all in one view.
+                </p>
+                <span class="feature-card-link">
+                    Go to Clients <span class="arrow">→</span>
+                </span>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a asp-controller="Contracts" asp-action="Index" class="feature-card">
+                <div class="feature-icon">📋</div>
+                <h3 class="feature-card-title">Contracts</h3>
+                <p class="feature-card-text">
+                    Draft, track, and manage contracts through their entire
+                    lifecycle — from creation to renewal or closure.
+                </p>
+                <span class="feature-card-link">
+                    Go to Contracts <span class="arrow">→</span>
+                </span>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a asp-controller="ServiceRequests" asp-action="Index" class="feature-card">
+                <div class="feature-icon">🔧</div>
+                <h3 class="feature-card-title">Service Requests</h3>
+                <p class="feature-card-text">
+                    Log, assign, and resolve service requests. Stay on top
+                    of your team's workload and client commitments.
+                </p>
+                <span class="feature-card-link">
+                    Go to Requests <span class="arrow">→</span>
+                </span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ── Quick access ──────────────────────────────────── -->
+    <div class="quick-access">
+        <p class="quick-access-title">Quick Access</p>
+
+        <a asp-controller="Clients" asp-action="Index" class="quick-link">
+            <span class="quick-link-label">
+                <span class="quick-link-dot"></span>
+                Clients
+            </span>
+            <span class="quick-link-arrow">→</span>
+        </a>
+
+        <a asp-controller="Contracts" asp-action="Index" class="quick-link">
+            <span class="quick-link-label">
+                <span class="quick-link-dot"></span>
+                Contracts
+            </span>
+            <span class="quick-link-arrow">→</span>
+        </a>
+
+        <a asp-controller="ServiceRequests" asp-action="Index" class="quick-link">
+            <span class="quick-link-label">
+                <span class="quick-link-dot"></span>
+                Service Requests
+            </span>
+            <span class="quick-link-arrow">→</span>
+        </a>
+
+        <a asp-controller="Home" asp-action="Privacy" class="quick-link">
+            <span class="quick-link-label">
+                <span class="quick-link-dot"></span>
+                Privacy Policy
+            </span>
+            <span class="quick-link-arrow">→</span>
+        </a>
+    </div>
+</div>

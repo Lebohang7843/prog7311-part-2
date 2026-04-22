@@ -1,0 +1,30 @@
+﻿@model IEnumerable<PROGPOE.Models.Contract>
+
+<h2>Contracts</h2>
+
+<a asp-action="Create" class="btn btn-primary">Create New</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Client</th>
+            <th>Status</th>
+            <th>File</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Client?.Name</td>
+                <td>@item.Status</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.AgreementFilePath))
+                    {
+                        <a href="@item.AgreementFilePath">Download</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

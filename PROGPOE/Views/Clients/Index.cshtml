@@ -1,0 +1,15 @@
+﻿@model IEnumerable<PROGPOE.Models.Client>
+
+<h2>Clients</h2>
+<a asp-action="Create">Add</a>
+
+<table class="table">
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.ContactDetails</td>
+            <td>@item.Region</td>
+        </tr>
+    }
+</table>
